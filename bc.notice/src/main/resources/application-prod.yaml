@@ -1,0 +1,60 @@
+spring:
+  application:
+    name: bc.notice
+  profiles:
+    default: prod
+  datasource:
+    url: ${DB_URL:jdbc:oracle:thin:@172.19.80.6:1521:orcl}
+    username: ${DB_USERNAME:bcsys}
+    password: ${DB_PASSWORD:ky181818}
+    driver-class-name: oracle.jdbc.OracleDriver
+    hikari:
+      pool-name: NoticeHikariPool
+      minimum-idle: 5
+      maximum-pool-size: 10
+      idle-timeout: 300000
+      max-lifetime: 1800000
+      connection-timeout: 30000
+      validation-timeout: 5000
+      data-source-properties:
+        oracle.net.CONNECT_TIMEOUT: 5000
+        oracle.jdbc.ReadTimeout: 60000
+        oracle.jdbc.defaultNChar: true
+ceisa:
+  base-url: ${CEISA_BASE_URL:https://apis-gw.beacukai.go.id/v2/openapi}
+  api-key: ${CEISA_API_KEY:}
+  client-id: ${CEISA_CLIENT_ID:}
+  client-secret: ${CEISA_CLIENT_SECRET:}
+  username: ${CEISA_USERNAME:}
+  password: ${CEISA_PASSWORD:}
+  connect-timeout: ${CEISA_CONNECT_TIMEOUT:30000}
+  read-timeout: ${CEISA_READ_TIMEOUT:60000}
+  forward-to-ceisa: ${CEISA_FORWARD:false}
+
+server:
+  port: ${SERVER_PORT:8083}
+
+app:
+  cors:
+    allowed-origin-patterns: ${CORS_ALLOWED_ORIGIN_PATTERNS:http://localhost:5173,http://127.0.0.1:5173,http://localhost:5173:[*],http://172.19.80.3,http://172.19.80.3:[*]}
+  auth:
+    login:
+      max-failed-attempts: ${AUTH_MAX_FAILED_ATTEMPTS:5}
+      lock-minutes: ${AUTH_LOCK_MINUTES:15}
+    password:
+      min-length: ${AUTH_PASSWORD_MIN_LENGTH:8}
+    forgot-password:
+      max-requests: ${AUTH_FORGOT_MAX_REQUESTS:3}
+      window-minutes: ${AUTH_FORGOT_WINDOW_MINUTES:15}
+      token-minutes: ${AUTH_FORGOT_TOKEN_MINUTES:30}
+      expose-token: ${AUTH_FORGOT_EXPOSE_TOKEN:true}
+    email-verification:
+      enabled: ${AUTH_EMAIL_VERIFICATION_ENABLED:false}
+    jwt:
+      secret: ${JWT_SECRET:bc-notice-local-jwt-secret-change-me}
+      access-token-expiration-ms: ${JWT_ACCESS_TOKEN_EXPIRATION_MS:1800000}
+      refresh-token-expiration-ms: ${JWT_REFRESH_TOKEN_EXPIRATION_MS:28800000}
+  session:
+    idle-timeout-minutes: ${AUTH_SESSION_IDLE_TIMEOUT_MINUTES:30}
+
+spring.mvc.problemdetails.enabled: true

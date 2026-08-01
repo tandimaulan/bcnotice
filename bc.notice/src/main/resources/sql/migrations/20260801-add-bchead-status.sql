@@ -1,0 +1,26 @@
+-- Upgrade existing BCSYS schemas created before TB_BCHEAD.STATUS was introduced.
+DECLARE
+  status_column_count NUMBER;
+BEGIN
+  SELECT COUNT(*)
+    INTO status_column_count
+    FROM ALL_TAB_COLUMNS
+   WHERE OWNER = 'BCSYS'
+     AND TABLE_NAME = 'TB_BCHEAD'
+     AND COLUMN_NAME = 'STATUS';
+
+  IF status_column_count = 0 THEN
+    EXECUTE IMMEDIATE
+      'ALTER TABLE BCSYS.TB_BCHEAD ADD (STATUS VARCHAR2(20) DEFAULT ''Draft'')';
+  END IF;
+END;
+/
+
+UPDATE BCSYS.TB_BCHEAD
+   SET STATUS = 'Draft'
+ WHERE STATUS IS NULL;
+
+ALTER TABLE BCSYS.TB_BCHEAD
+  MODIFY (STATUS DEFAULT 'Draft' NOT NULL);
+
+COMMIT;

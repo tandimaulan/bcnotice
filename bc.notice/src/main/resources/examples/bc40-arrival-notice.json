@@ -1,0 +1,115 @@
+{
+  "asalData": "S",
+  "bruto": 17.7,
+  "kodeJenisTpb": "1",
+  "hargaPenyerahan": 36300000.0,
+  "jabatanTtd": "MANAGER",
+  "kodeDokumen": "40",
+  "kodeKantor": "0504",
+  "kodeTujuanPengiriman": "1",
+  "kotaTtd": "SERANG",
+  "namaTtd": "LONG WAY",
+  "netto": 13.9,
+  "nomorAju": "05044000001520260706000001",
+  "seri": 1,
+  "tanggalAju": "2026-07-06",
+  "tanggalTtd": "2026-07-06",
+  "volume": 0.0,
+  "entitas": [
+    {
+      "alamatEntitas": "JL RAYA SERANG KM.71 TAMBAK KIBIN KAB. SERANG BANTEN",
+      "kodeEntitas": "3",
+      "kodeJenisIdentitas": "6",
+      "namaEntitas": "PT. KA YUEN INDONESIA",
+      "nibEntitas": "0021931431057000",
+      "nomorIdentitas": "0021931431057000",
+      "nomorIjinEntitas": "KM-113/WBC.07/2024",
+      "seriEntitas": 1,
+      "tanggalIjinEntitas": "2024-06-24"
+    },
+    {
+      "alamatEntitas": "BUKIT CENGKEH II BLOK E1 20, TUGU, CIMANGGIS, KOTA DEPOK, JAWA BARAT 16451",
+      "kodeEntitas": "7",
+      "kodeJenisApi": "-",
+      "kodeJenisIdentitas": "6",
+      "namaEntitas": "CV. MITRA GEMILANG",
+      "nibEntitas": "0312056252412000",
+      "nomorIdentitas": "0312056252412000",
+      "seriEntitas": 2
+    },
+    {
+      "alamatEntitas": "BUKIT CENGKEH II BLOK E1 20, TUGU, CIMANGGIS, KOTA DEPOK, JAWA BARAT 16451",
+      "kodeEntitas": "9",
+      "kodeJenisApi": "-",
+      "kodeJenisIdentitas": "6",
+      "namaEntitas": "CV. MITRA GEMILANG",
+      "nibEntitas": "0312056252412000",
+      "nomorIdentitas": "0312056252412000",
+      "seriEntitas": 3
+    }
+  ],
+  "dokumen": [
+    { "kodeDokumen": "380", "nomorDokumen": "141/INV/MG/VII/2026", "seriDokumen": 1, "tanggalDokumen": "2026-07-06" },
+    { "kodeDokumen": "217", "nomorDokumen": "141/PL/MG/VII/2026", "seriDokumen": 2, "tanggalDokumen": "2026-07-06" },
+    { "kodeDokumen": "900", "nomorDokumen": "BI260629003", "seriDokumen": 3, "tanggalDokumen": "2026-06-29" }
+  ],
+  "pengangkut": [
+    { "namaPengangkut": "MINI BUS", "nomorPengangkut": "B 9389 ECB", "seriPengangkut": 1 }
+  ],
+  "kemasan": [
+    { "jumlahKemasan": 3, "kodeJenisKemasan": "CT", "merkKemasan": "AS INVOICE", "seriKemasan": 1 }
+  ],
+  "pungutan": [
+    { "kodeFasilitasTarif": "6", "kodeJenisPungutan": "PPN", "nilaiPungutan": 4356000.0 }
+  ],
+  "barang": [
+    {
+      "bruto": 8.6,
+      "hargaPenyerahan": 3500000.0,
+      "hargaSatuan": 1750000.0,
+      "jumlahKemasan": 2.0,
+      "jumlahSatuan": 2.0,
+      "kodeBarang": "ZKYIC000100090",
+      "kodeDokumen": "40",
+      "kodeJenisKemasan": "CT",
+      "kodeSatuanBarang": "PCE",
+      "merk": "LENOVO",
+      "netto": 6.0,
+      "nilaiBarang": 3500000.0,
+      "posTarif": "84733090",
+      "seriBarang": 1,
+      "spesifikasiLain": "-",
+      "tipe": "L24I-40",
+      "ukuran": "23.8 INCH FHD",
+      "uraian": "LENOVO L24I-40 23.8 INCH FHD MONITOR",
+      "volume": 0.0,
+      "barangTarif": [
+        { "kodeJenisTarif": "1", "jumlahSatuan": 2.0, "kodeFasilitasTarif": "6", "kodeSatuanBarang": "PCE", "nilaiBayar": 0.0, "nilaiFasilitas": 420000.0, "nilaiSudahDilunasi": 0.0, "seriBarang": 1, "tarif": 12.0, "tarifFasilitas": 100.0, "kodeJenisPungutan": "PPN" }
+      ]
+    },
+    {
+      "bruto": 9.1,
+      "hargaPenyerahan": 32800000.0,
+      "hargaSatuan": 32800000.0,
+      "jumlahKemasan": 1.0,
+      "jumlahSatuan": 1.0,
+      "kodeBarang": "ZKYIC000100108",
+      "kodeDokumen": "40",
+      "kodeJenisKemasan": "CT",
+      "kodeSatuanBarang": "PCE",
+      "merk": "INTEL/ASUS",
+      "netto": 7.9,
+      "nilaiBarang": 32800000.0,
+      "posTarif": "84733090",
+      "seriBarang": 2,
+      "spesifikasiLain": "-",
+      "tipe": "I7-14700K/Z790-P",
+      "ukuran": "-",
+      "uraian": "DESKTOP COMPUTER INTEL I7-14700K, ASUS Z790-P",
+      "volume": 0.0,
+      "barangTarif": [
+        { "kodeJenisTarif": "1", "jumlahSatuan": 1.0, "kodeFasilitasTarif": "6", "kodeSatuanBarang": "PCE", "nilaiBayar": 0.0, "nilaiFasilitas": 3936000.0, "nilaiSudahDilunasi": 0.0, "seriBarang": 2, "tarif": 12.0, "tarifFasilitas": 100.0, "kodeJenisPungutan": "PPN" }
+      ]
+    }
+  ]
+}

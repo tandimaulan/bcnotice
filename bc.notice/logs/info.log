@@ -1,0 +1,201 @@
+2026-08-01 09:22:44.996 [background-preinit] INFO  o.h.validator.internal.util.Version - [] - HV000001: Hibernate Validator 9.1.0.Final
+2026-08-01 09:22:45.025 [restartedMain] INFO  com.kyi.bc.notice.Application - [] - Starting Application using Java 25.0.4 with PID 10428 (D:\bc-workspace\bcnotice\bc.notice\target\classes started by KYI.2310010 in D:\bc-workspace\bcnotice\bc.notice)
+2026-08-01 09:22:45.026 [restartedMain] INFO  com.kyi.bc.notice.Application - [] - The following 1 profile is active: "dev"
+2026-08-01 09:22:45.107 [restartedMain] INFO  o.s.b.d.restart.ChangeableUrls - [] - The Class-Path manifest attribute in C:\Users\KYI.2310010\.m2\repository\com\oracle\database\jdbc\ojdbc11\23.26.2.0.0\ojdbc11-23.26.2.0.0.jar referenced one or more files that do not exist: file:/C:/Users/KYI.2310010/.m2/repository/com/oracle/database/jdbc/ojdbc11/23.26.2.0.0/oraclepki.jar
+2026-08-01 09:22:45.108 [restartedMain] INFO  o.s.b.d.e.DevToolsPropertyDefaultsPostProcessor - [] - Devtools property defaults active! Set 'spring.devtools.add-properties' to 'false' to disable
+2026-08-01 09:22:45.109 [restartedMain] INFO  o.s.b.d.e.DevToolsPropertyDefaultsPostProcessor - [] - For additional web related logging consider setting the 'logging.level.web' property to 'DEBUG'
+2026-08-01 09:22:46.056 [restartedMain] INFO  o.s.boot.tomcat.TomcatWebServer - [] - Tomcat initialized with port 8083 (http)
+2026-08-01 09:22:46.065 [restartedMain] INFO  o.a.coyote.http11.Http11NioProtocol - [] - Initializing ProtocolHandler ["http-nio-8083"]
+2026-08-01 09:22:46.067 [restartedMain] INFO  o.a.catalina.core.StandardService - [] - Starting service [Tomcat]
+2026-08-01 09:22:46.067 [restartedMain] INFO  o.a.catalina.core.StandardEngine - [] - Starting Servlet engine: [Apache Tomcat/11.0.22]
+2026-08-01 09:22:46.092 [restartedMain] INFO  o.s.b.w.c.s.WebApplicationContextInitializer - [] - Root WebApplicationContext: initialization completed in 983 ms
+2026-08-01 09:22:46.689 [restartedMain] INFO  o.s.s.c.a.a.c.InitializeUserDetailsBeanManagerConfigurer$InitializeUserDetailsManagerConfigurer - [] - Global AuthenticationManager configured with UserDetailsService bean with name customUserDetailsService
+2026-08-01 09:22:47.017 [restartedMain] INFO  o.a.coyote.http11.Http11NioProtocol - [] - Starting ProtocolHandler ["http-nio-8083"]
+2026-08-01 09:22:47.032 [restartedMain] INFO  o.s.boot.tomcat.TomcatWebServer - [] - Tomcat started on port 8083 (http) with context path '/'
+2026-08-01 09:22:47.036 [restartedMain] INFO  com.kyi.bc.notice.Application - [] - Started Application in 2.357 seconds (process running for 2.675)
+2026-08-01 09:22:59.077 [http-nio-8083-exec-1] INFO  o.a.c.c.C.[Tomcat].[localhost].[/] - [] - Initializing Spring DispatcherServlet 'dispatcherServlet'
+2026-08-01 09:22:59.077 [http-nio-8083-exec-1] INFO  o.s.web.servlet.DispatcherServlet - [] - Initializing Servlet 'dispatcherServlet'
+2026-08-01 09:22:59.077 [http-nio-8083-exec-1] INFO  o.s.web.servlet.DispatcherServlet - [] - Completed initialization in 0 ms
+2026-08-01 09:22:59.161 [http-nio-8083-exec-1] INFO  com.zaxxer.hikari.HikariDataSource - [] - NoticeHikariPool - Starting...
+2026-08-01 09:22:59.364 [http-nio-8083-exec-1] INFO  com.zaxxer.hikari.pool.HikariPool - [] - NoticeHikariPool - Added connection oracle.jdbc.driver.T4CConnection@2d4d04a0
+2026-08-01 09:22:59.364 [http-nio-8083-exec-1] INFO  com.zaxxer.hikari.HikariDataSource - [] - NoticeHikariPool - Start completed.
+2026-08-01 09:24:57.197 [File Watcher] INFO  o.s.b.d.a.LocalDevToolsAutoConfiguration$RestartingClassPathChangeChangedEventListener - [] - Restarting due to 126 class path changes (0 additions, 126 deletions, 0 modifications)
+2026-08-01 09:24:57.209 [Thread-1] INFO  o.s.boot.tomcat.GracefulShutdown - [] - Commencing graceful shutdown. Waiting for active requests to complete
+2026-08-01 09:24:57.211 [tomcat-shutdown] INFO  o.a.coyote.http11.Http11NioProtocol - [] - Pausing ProtocolHandler ["http-nio-8083"]
+2026-08-01 09:24:57.222 [tomcat-shutdown] INFO  o.s.boot.tomcat.GracefulShutdown - [] - Graceful shutdown complete
+2026-08-01 09:24:57.226 [Thread-1] INFO  o.a.coyote.http11.Http11NioProtocol - [] - Stopping ProtocolHandler ["http-nio-8083"]
+2026-08-01 09:24:57.239 [Thread-1] INFO  com.zaxxer.hikari.HikariDataSource - [] - NoticeHikariPool - Shutdown initiated...
+2026-08-01 09:24:57.344 [Thread-1] INFO  com.zaxxer.hikari.HikariDataSource - [] - NoticeHikariPool - Shutdown completed.
+2026-08-01 09:26:43.498 [background-preinit] INFO  o.h.validator.internal.util.Version - [] - HV000001: Hibernate Validator 9.1.0.Final
+2026-08-01 09:26:43.640 [main] INFO  com.kyi.bc.notice.Application - [] - Starting Application v0.0.1 using Java 21.0.10 with PID 1956 (D:\bc-workspace\bcnotice\bc.notice\target\bc-notice-0.0.1.jar started by KYI.2310010 in D:\bc-workspace\bcnotice\bc.notice)
+2026-08-01 09:26:43.643 [main] INFO  com.kyi.bc.notice.Application - [] - The following 1 profile is active: "local"
+2026-08-01 09:26:48.475 [main] INFO  o.s.boot.tomcat.TomcatWebServer - [] - Tomcat initialized with port 8083 (http)
+2026-08-01 09:26:48.500 [main] INFO  o.a.coyote.http11.Http11NioProtocol - [] - Initializing ProtocolHandler ["http-nio-8083"]
+2026-08-01 09:26:48.506 [main] INFO  o.a.catalina.core.StandardService - [] - Starting service [Tomcat]
+2026-08-01 09:26:48.506 [main] INFO  o.a.catalina.core.StandardEngine - [] - Starting Servlet engine: [Apache Tomcat/11.0.22]
+2026-08-01 09:26:48.568 [main] INFO  o.s.b.w.c.s.WebApplicationContextInitializer - [] - Root WebApplicationContext: initialization completed in 4762 ms
+2026-08-01 09:26:51.644 [main] INFO  o.s.s.c.a.a.c.InitializeUserDetailsBeanManagerConfigurer$InitializeUserDetailsManagerConfigurer - [] - Global AuthenticationManager configured with UserDetailsService bean with name customUserDetailsService
+2026-08-01 09:26:53.893 [main] INFO  o.a.coyote.http11.Http11NioProtocol - [] - Starting ProtocolHandler ["http-nio-8083"]
+2026-08-01 09:26:53.942 [main] INFO  o.s.boot.tomcat.TomcatWebServer - [] - Tomcat started on port 8083 (http) with context path '/'
+2026-08-01 09:26:53.955 [main] INFO  com.kyi.bc.notice.Application - [] - Started Application in 11.554 seconds (process running for 12.907)
+2026-08-01 09:27:26.444 [http-nio-8083-exec-2] INFO  o.a.c.c.C.[Tomcat].[localhost].[/] - [] - Initializing Spring DispatcherServlet 'dispatcherServlet'
+2026-08-01 09:27:26.445 [http-nio-8083-exec-2] INFO  o.s.web.servlet.DispatcherServlet - [] - Initializing Servlet 'dispatcherServlet'
+2026-08-01 09:27:26.445 [http-nio-8083-exec-2] INFO  o.s.web.servlet.DispatcherServlet - [] - Completed initialization in 0 ms
+2026-08-01 09:27:26.547 [http-nio-8083-exec-2] INFO  com.zaxxer.hikari.HikariDataSource - [] - NoticeHikariPool - Starting...
+2026-08-01 09:27:26.912 [http-nio-8083-exec-2] INFO  com.zaxxer.hikari.pool.HikariPool - [] - NoticeHikariPool - Added connection oracle.jdbc.driver.T4CConnection@4c21176d
+2026-08-01 09:27:26.913 [http-nio-8083-exec-2] INFO  com.zaxxer.hikari.HikariDataSource - [] - NoticeHikariPool - Start completed.
+2026-08-01 09:30:07.605 [background-preinit] INFO  o.h.validator.internal.util.Version - [] - HV000001: Hibernate Validator 9.1.0.Final
+2026-08-01 09:30:07.636 [restartedMain] INFO  com.kyi.bc.notice.Application - [] - Starting Application using Java 25.0.4 with PID 16380 (D:\bc-workspace\bcnotice\bc.notice\target\classes started by KYI.2310010 in D:\bc-workspace\bcnotice\bc.notice)
+2026-08-01 09:30:07.637 [restartedMain] INFO  com.kyi.bc.notice.Application - [] - The following 1 profile is active: "dev"
+2026-08-01 09:30:07.681 [restartedMain] INFO  o.s.b.d.restart.ChangeableUrls - [] - The Class-Path manifest attribute in C:\Users\KYI.2310010\.m2\repository\com\oracle\database\jdbc\ojdbc11\23.26.2.0.0\ojdbc11-23.26.2.0.0.jar referenced one or more files that do not exist: file:/C:/Users/KYI.2310010/.m2/repository/com/oracle/database/jdbc/ojdbc11/23.26.2.0.0/oraclepki.jar
+2026-08-01 09:30:07.682 [restartedMain] INFO  o.s.b.d.restart.ChangeableUrls - [] - The Class-Path manifest attribute in C:\Users\KYI.2310010\.m2\repository\com\oracle\database\nls\orai18n\23.26.2.0.0\orai18n-23.26.2.0.0.jar referenced one or more files that do not exist: file:/C:/Users/KYI.2310010/.m2/repository/com/oracle/database/nls/orai18n/23.26.2.0.0/orai18n-mapping.jar,file:/C:/Users/KYI.2310010/.m2/repository/com/oracle/database/nls/orai18n/23.26.2.0.0/orai18n-utility.jar,file:/C:/Users/KYI.2310010/.m2/repository/com/oracle/database/nls/orai18n/23.26.2.0.0/orai18n-collation.jar,file:/C:/Users/KYI.2310010/.m2/repository/com/oracle/database/nls/orai18n/23.26.2.0.0/orai18n-translation.jar,file:/C:/Users/KYI.2310010/.m2/repository/com/oracle/database/nls/orai18n/23.26.2.0.0/orai18n-net.jar,file:/C:/Users/KYI.2310010/.m2/repository/com/oracle/database/nls/orai18n/23.26.2.0.0/orai18n-servlet.jar,file:/C:/Users/KYI.2310010/.m2/repository/com/oracle/database/nls/orai18n/23.26.2.0.0/orai18n-lcsd.jar,file:/C:/Users/KYI.2310010/.m2/repository/com/oracle/database/nls/orai18n/23.26.2.0.0/orai18n-tools.jar,file:/C:/Users/KYI.2310010/.m2/repository/com/oracle/database/nls/orai18n/23.26.2.0.0/gdk_custom.jar
+2026-08-01 09:30:07.682 [restartedMain] INFO  o.s.b.d.e.DevToolsPropertyDefaultsPostProcessor - [] - Devtools property defaults active! Set 'spring.devtools.add-properties' to 'false' to disable
+2026-08-01 09:30:07.682 [restartedMain] INFO  o.s.b.d.e.DevToolsPropertyDefaultsPostProcessor - [] - For additional web related logging consider setting the 'logging.level.web' property to 'DEBUG'
+2026-08-01 09:30:08.633 [restartedMain] INFO  o.s.boot.tomcat.TomcatWebServer - [] - Tomcat initialized with port 8083 (http)
+2026-08-01 09:30:08.640 [restartedMain] INFO  o.a.coyote.http11.Http11NioProtocol - [] - Initializing ProtocolHandler ["http-nio-8083"]
+2026-08-01 09:30:08.642 [restartedMain] INFO  o.a.catalina.core.StandardService - [] - Starting service [Tomcat]
+2026-08-01 09:30:08.643 [restartedMain] INFO  o.a.catalina.core.StandardEngine - [] - Starting Servlet engine: [Apache Tomcat/11.0.22]
+2026-08-01 09:30:08.674 [restartedMain] INFO  o.s.b.w.c.s.WebApplicationContextInitializer - [] - Root WebApplicationContext: initialization completed in 991 ms
+2026-08-01 09:30:09.266 [restartedMain] INFO  o.s.s.c.a.a.c.InitializeUserDetailsBeanManagerConfigurer$InitializeUserDetailsManagerConfigurer - [] - Global AuthenticationManager configured with UserDetailsService bean with name customUserDetailsService
+2026-08-01 09:30:09.574 [restartedMain] INFO  o.a.coyote.http11.Http11NioProtocol - [] - Starting ProtocolHandler ["http-nio-8083"]
+2026-08-01 09:30:09.594 [restartedMain] INFO  o.s.b.a.l.ConditionEvaluationReportLogger - [] - 
+
+Error starting ApplicationContext. To display the condition evaluation report re-run your application with 'debug' enabled.
+2026-08-01 09:30:48.060 [background-preinit] INFO  o.h.validator.internal.util.Version - [] - HV000001: Hibernate Validator 9.1.0.Final
+2026-08-01 09:30:48.119 [restartedMain] INFO  com.kyi.bc.notice.Application - [] - Starting Application using Java 25.0.4 with PID 672 (D:\bc-workspace\bcnotice\bc.notice\target\classes started by KYI.2310010 in D:\bc-workspace\bcnotice\bc.notice)
+2026-08-01 09:30:48.122 [restartedMain] INFO  com.kyi.bc.notice.Application - [] - The following 1 profile is active: "dev"
+2026-08-01 09:30:48.222 [restartedMain] INFO  o.s.b.d.restart.ChangeableUrls - [] - The Class-Path manifest attribute in C:\Users\KYI.2310010\.m2\repository\com\oracle\database\jdbc\ojdbc11\23.26.2.0.0\ojdbc11-23.26.2.0.0.jar referenced one or more files that do not exist: file:/C:/Users/KYI.2310010/.m2/repository/com/oracle/database/jdbc/ojdbc11/23.26.2.0.0/oraclepki.jar
+2026-08-01 09:30:48.223 [restartedMain] INFO  o.s.b.d.restart.ChangeableUrls - [] - The Class-Path manifest attribute in C:\Users\KYI.2310010\.m2\repository\com\oracle\database\nls\orai18n\23.26.2.0.0\orai18n-23.26.2.0.0.jar referenced one or more files that do not exist: file:/C:/Users/KYI.2310010/.m2/repository/com/oracle/database/nls/orai18n/23.26.2.0.0/orai18n-mapping.jar,file:/C:/Users/KYI.2310010/.m2/repository/com/oracle/database/nls/orai18n/23.26.2.0.0/orai18n-utility.jar,file:/C:/Users/KYI.2310010/.m2/repository/com/oracle/database/nls/orai18n/23.26.2.0.0/orai18n-collation.jar,file:/C:/Users/KYI.2310010/.m2/repository/com/oracle/database/nls/orai18n/23.26.2.0.0/orai18n-translation.jar,file:/C:/Users/KYI.2310010/.m2/repository/com/oracle/database/nls/orai18n/23.26.2.0.0/orai18n-net.jar,file:/C:/Users/KYI.2310010/.m2/repository/com/oracle/database/nls/orai18n/23.26.2.0.0/orai18n-servlet.jar,file:/C:/Users/KYI.2310010/.m2/repository/com/oracle/database/nls/orai18n/23.26.2.0.0/orai18n-lcsd.jar,file:/C:/Users/KYI.2310010/.m2/repository/com/oracle/database/nls/orai18n/23.26.2.0.0/orai18n-tools.jar,file:/C:/Users/KYI.2310010/.m2/repository/com/oracle/database/nls/orai18n/23.26.2.0.0/gdk_custom.jar
+2026-08-01 09:30:48.223 [restartedMain] INFO  o.s.b.d.e.DevToolsPropertyDefaultsPostProcessor - [] - Devtools property defaults active! Set 'spring.devtools.add-properties' to 'false' to disable
+2026-08-01 09:30:48.224 [restartedMain] INFO  o.s.b.d.e.DevToolsPropertyDefaultsPostProcessor - [] - For additional web related logging consider setting the 'logging.level.web' property to 'DEBUG'
+2026-08-01 09:30:50.150 [restartedMain] INFO  o.s.boot.tomcat.TomcatWebServer - [] - Tomcat initialized with port 8083 (http)
+2026-08-01 09:30:50.162 [restartedMain] INFO  o.a.coyote.http11.Http11NioProtocol - [] - Initializing ProtocolHandler ["http-nio-8083"]
+2026-08-01 09:30:50.165 [restartedMain] INFO  o.a.catalina.core.StandardService - [] - Starting service [Tomcat]
+2026-08-01 09:30:50.166 [restartedMain] INFO  o.a.catalina.core.StandardEngine - [] - Starting Servlet engine: [Apache Tomcat/11.0.22]
+2026-08-01 09:30:50.206 [restartedMain] INFO  o.s.b.w.c.s.WebApplicationContextInitializer - [] - Root WebApplicationContext: initialization completed in 1982 ms
+2026-08-01 09:30:52.206 [restartedMain] INFO  o.s.s.c.a.a.c.InitializeUserDetailsBeanManagerConfigurer$InitializeUserDetailsManagerConfigurer - [] - Global AuthenticationManager configured with UserDetailsService bean with name customUserDetailsService
+2026-08-01 09:30:53.694 [restartedMain] INFO  o.a.coyote.http11.Http11NioProtocol - [] - Starting ProtocolHandler ["http-nio-8083"]
+2026-08-01 09:30:53.800 [restartedMain] INFO  o.s.b.a.l.ConditionEvaluationReportLogger - [] - 
+
+Error starting ApplicationContext. To display the condition evaluation report re-run your application with 'debug' enabled.
+2026-08-01 09:31:23.854 [background-preinit] INFO  o.h.validator.internal.util.Version - [] - HV000001: Hibernate Validator 9.1.0.Final
+2026-08-01 09:31:23.884 [restartedMain] INFO  com.kyi.bc.notice.Application - [] - Starting Application using Java 25.0.4 with PID 3972 (D:\bc-workspace\bcnotice\bc.notice\target\classes started by KYI.2310010 in D:\bc-workspace\bcnotice\bc.notice)
+2026-08-01 09:31:23.885 [restartedMain] INFO  com.kyi.bc.notice.Application - [] - The following 1 profile is active: "dev"
+2026-08-01 09:31:23.924 [restartedMain] INFO  o.s.b.d.restart.ChangeableUrls - [] - The Class-Path manifest attribute in C:\Users\KYI.2310010\.m2\repository\com\oracle\database\jdbc\ojdbc11\23.26.2.0.0\ojdbc11-23.26.2.0.0.jar referenced one or more files that do not exist: file:/C:/Users/KYI.2310010/.m2/repository/com/oracle/database/jdbc/ojdbc11/23.26.2.0.0/oraclepki.jar
+2026-08-01 09:31:23.925 [restartedMain] INFO  o.s.b.d.restart.ChangeableUrls - [] - The Class-Path manifest attribute in C:\Users\KYI.2310010\.m2\repository\com\oracle\database\nls\orai18n\23.26.2.0.0\orai18n-23.26.2.0.0.jar referenced one or more files that do not exist: file:/C:/Users/KYI.2310010/.m2/repository/com/oracle/database/nls/orai18n/23.26.2.0.0/orai18n-mapping.jar,file:/C:/Users/KYI.2310010/.m2/repository/com/oracle/database/nls/orai18n/23.26.2.0.0/orai18n-utility.jar,file:/C:/Users/KYI.2310010/.m2/repository/com/oracle/database/nls/orai18n/23.26.2.0.0/orai18n-collation.jar,file:/C:/Users/KYI.2310010/.m2/repository/com/oracle/database/nls/orai18n/23.26.2.0.0/orai18n-translation.jar,file:/C:/Users/KYI.2310010/.m2/repository/com/oracle/database/nls/orai18n/23.26.2.0.0/orai18n-net.jar,file:/C:/Users/KYI.2310010/.m2/repository/com/oracle/database/nls/orai18n/23.26.2.0.0/orai18n-servlet.jar,file:/C:/Users/KYI.2310010/.m2/repository/com/oracle/database/nls/orai18n/23.26.2.0.0/orai18n-lcsd.jar,file:/C:/Users/KYI.2310010/.m2/repository/com/oracle/database/nls/orai18n/23.26.2.0.0/orai18n-tools.jar,file:/C:/Users/KYI.2310010/.m2/repository/com/oracle/database/nls/orai18n/23.26.2.0.0/gdk_custom.jar
+2026-08-01 09:31:23.925 [restartedMain] INFO  o.s.b.d.e.DevToolsPropertyDefaultsPostProcessor - [] - Devtools property defaults active! Set 'spring.devtools.add-properties' to 'false' to disable
+2026-08-01 09:31:23.925 [restartedMain] INFO  o.s.b.d.e.DevToolsPropertyDefaultsPostProcessor - [] - For additional web related logging consider setting the 'logging.level.web' property to 'DEBUG'
+2026-08-01 09:31:24.940 [restartedMain] INFO  o.s.boot.tomcat.TomcatWebServer - [] - Tomcat initialized with port 8083 (http)
+2026-08-01 09:31:24.948 [restartedMain] INFO  o.a.coyote.http11.Http11NioProtocol - [] - Initializing ProtocolHandler ["http-nio-8083"]
+2026-08-01 09:31:24.950 [restartedMain] INFO  o.a.catalina.core.StandardService - [] - Starting service [Tomcat]
+2026-08-01 09:31:24.950 [restartedMain] INFO  o.a.catalina.core.StandardEngine - [] - Starting Servlet engine: [Apache Tomcat/11.0.22]
+2026-08-01 09:31:24.980 [restartedMain] INFO  o.s.b.w.c.s.WebApplicationContextInitializer - [] - Root WebApplicationContext: initialization completed in 1055 ms
+2026-08-01 09:31:25.580 [restartedMain] INFO  o.s.s.c.a.a.c.InitializeUserDetailsBeanManagerConfigurer$InitializeUserDetailsManagerConfigurer - [] - Global AuthenticationManager configured with UserDetailsService bean with name customUserDetailsService
+2026-08-01 09:31:25.907 [restartedMain] INFO  o.a.coyote.http11.Http11NioProtocol - [] - Starting ProtocolHandler ["http-nio-8083"]
+2026-08-01 09:31:25.922 [restartedMain] INFO  o.s.boot.tomcat.TomcatWebServer - [] - Tomcat started on port 8083 (http) with context path '/'
+2026-08-01 09:31:25.927 [restartedMain] INFO  com.kyi.bc.notice.Application - [] - Started Application in 2.395 seconds (process running for 2.745)
+2026-08-01 09:31:39.031 [http-nio-8083-exec-1] INFO  o.a.c.c.C.[Tomcat].[localhost].[/] - [] - Initializing Spring DispatcherServlet 'dispatcherServlet'
+2026-08-01 09:31:39.032 [http-nio-8083-exec-1] INFO  o.s.web.servlet.DispatcherServlet - [] - Initializing Servlet 'dispatcherServlet'
+2026-08-01 09:31:39.033 [http-nio-8083-exec-1] INFO  o.s.web.servlet.DispatcherServlet - [] - Completed initialization in 1 ms
+2026-08-01 09:31:39.102 [http-nio-8083-exec-1] INFO  com.zaxxer.hikari.HikariDataSource - [] - NoticeHikariPool - Starting...
+2026-08-01 09:31:39.313 [http-nio-8083-exec-1] INFO  com.zaxxer.hikari.pool.HikariPool - [] - NoticeHikariPool - Added connection oracle.jdbc.driver.T4CConnection@4ee263df
+2026-08-01 09:31:39.313 [http-nio-8083-exec-1] INFO  com.zaxxer.hikari.HikariDataSource - [] - NoticeHikariPool - Start completed.
+2026-08-01 09:35:02.633 [SpringApplicationShutdownHook] INFO  o.s.boot.tomcat.GracefulShutdown - [] - Commencing graceful shutdown. Waiting for active requests to complete
+2026-08-01 09:35:02.640 [tomcat-shutdown] INFO  o.s.boot.tomcat.GracefulShutdown - [] - Graceful shutdown complete
+2026-08-01 09:35:02.646 [SpringApplicationShutdownHook] INFO  com.zaxxer.hikari.HikariDataSource - [] - NoticeHikariPool - Shutdown initiated...
+2026-08-01 09:35:02.692 [SpringApplicationShutdownHook] INFO  com.zaxxer.hikari.HikariDataSource - [] - NoticeHikariPool - Shutdown completed.
+2026-08-01 09:58:13.720 [background-preinit] INFO  o.h.validator.internal.util.Version - [] - HV000001: Hibernate Validator 9.1.0.Final
+2026-08-01 09:58:13.758 [restartedMain] INFO  com.kyi.bc.notice.Application - [] - Starting Application using Java 25.0.4 with PID 12580 (D:\bc-workspace\bcnotice\bc.notice\target\classes started by KYI.2310010 in D:\bc-workspace\bcnotice\bc.notice)
+2026-08-01 09:58:13.760 [restartedMain] INFO  com.kyi.bc.notice.Application - [] - The following 1 profile is active: "dev"
+2026-08-01 09:58:13.820 [restartedMain] INFO  o.s.b.d.restart.ChangeableUrls - [] - The Class-Path manifest attribute in C:\Users\KYI.2310010\.m2\repository\com\oracle\database\jdbc\ojdbc11\23.26.2.0.0\ojdbc11-23.26.2.0.0.jar referenced one or more files that do not exist: file:/C:/Users/KYI.2310010/.m2/repository/com/oracle/database/jdbc/ojdbc11/23.26.2.0.0/oraclepki.jar
+2026-08-01 09:58:13.822 [restartedMain] INFO  o.s.b.d.restart.ChangeableUrls - [] - The Class-Path manifest attribute in C:\Users\KYI.2310010\.m2\repository\com\oracle\database\nls\orai18n\23.26.2.0.0\orai18n-23.26.2.0.0.jar referenced one or more files that do not exist: file:/C:/Users/KYI.2310010/.m2/repository/com/oracle/database/nls/orai18n/23.26.2.0.0/orai18n-mapping.jar,file:/C:/Users/KYI.2310010/.m2/repository/com/oracle/database/nls/orai18n/23.26.2.0.0/orai18n-utility.jar,file:/C:/Users/KYI.2310010/.m2/repository/com/oracle/database/nls/orai18n/23.26.2.0.0/orai18n-collation.jar,file:/C:/Users/KYI.2310010/.m2/repository/com/oracle/database/nls/orai18n/23.26.2.0.0/orai18n-translation.jar,file:/C:/Users/KYI.2310010/.m2/repository/com/oracle/database/nls/orai18n/23.26.2.0.0/orai18n-net.jar,file:/C:/Users/KYI.2310010/.m2/repository/com/oracle/database/nls/orai18n/23.26.2.0.0/orai18n-servlet.jar,file:/C:/Users/KYI.2310010/.m2/repository/com/oracle/database/nls/orai18n/23.26.2.0.0/orai18n-lcsd.jar,file:/C:/Users/KYI.2310010/.m2/repository/com/oracle/database/nls/orai18n/23.26.2.0.0/orai18n-tools.jar,file:/C:/Users/KYI.2310010/.m2/repository/com/oracle/database/nls/orai18n/23.26.2.0.0/gdk_custom.jar
+2026-08-01 09:58:13.823 [restartedMain] INFO  o.s.b.d.e.DevToolsPropertyDefaultsPostProcessor - [] - Devtools property defaults active! Set 'spring.devtools.add-properties' to 'false' to disable
+2026-08-01 09:58:13.824 [restartedMain] INFO  o.s.b.d.e.DevToolsPropertyDefaultsPostProcessor - [] - For additional web related logging consider setting the 'logging.level.web' property to 'DEBUG'
+2026-08-01 09:58:15.336 [restartedMain] INFO  o.s.boot.tomcat.TomcatWebServer - [] - Tomcat initialized with port 8083 (http)
+2026-08-01 09:58:15.360 [restartedMain] INFO  o.a.coyote.http11.Http11NioProtocol - [] - Initializing ProtocolHandler ["http-nio-8083"]
+2026-08-01 09:58:15.365 [restartedMain] INFO  o.a.catalina.core.StandardService - [] - Starting service [Tomcat]
+2026-08-01 09:58:15.366 [restartedMain] INFO  o.a.catalina.core.StandardEngine - [] - Starting Servlet engine: [Apache Tomcat/11.0.22]
+2026-08-01 09:58:15.462 [restartedMain] INFO  o.s.b.w.c.s.WebApplicationContextInitializer - [] - Root WebApplicationContext: initialization completed in 1636 ms
+2026-08-01 09:58:16.412 [restartedMain] INFO  o.s.s.c.a.a.c.InitializeUserDetailsBeanManagerConfigurer$InitializeUserDetailsManagerConfigurer - [] - Global AuthenticationManager configured with UserDetailsService bean with name customUserDetailsService
+2026-08-01 09:58:16.732 [restartedMain] INFO  o.a.coyote.http11.Http11NioProtocol - [] - Starting ProtocolHandler ["http-nio-8083"]
+2026-08-01 09:58:16.752 [restartedMain] INFO  o.s.boot.tomcat.TomcatWebServer - [] - Tomcat started on port 8083 (http) with context path '/'
+2026-08-01 09:58:16.758 [restartedMain] INFO  com.kyi.bc.notice.Application - [] - Started Application in 3.604 seconds (process running for 3.98)
+2026-08-01 09:58:23.675 [http-nio-8083-exec-1] INFO  o.a.c.c.C.[Tomcat].[localhost].[/] - [] - Initializing Spring DispatcherServlet 'dispatcherServlet'
+2026-08-01 09:58:23.675 [http-nio-8083-exec-1] INFO  o.s.web.servlet.DispatcherServlet - [] - Initializing Servlet 'dispatcherServlet'
+2026-08-01 09:58:23.675 [http-nio-8083-exec-1] INFO  o.s.web.servlet.DispatcherServlet - [] - Completed initialization in 0 ms
+2026-08-01 09:58:23.763 [http-nio-8083-exec-1] INFO  com.zaxxer.hikari.HikariDataSource - [] - NoticeHikariPool - Starting...
+2026-08-01 09:58:23.991 [http-nio-8083-exec-1] INFO  com.zaxxer.hikari.pool.HikariPool - [] - NoticeHikariPool - Added connection oracle.jdbc.driver.T4CConnection@68c7274f
+2026-08-01 09:58:23.993 [http-nio-8083-exec-1] INFO  com.zaxxer.hikari.HikariDataSource - [] - NoticeHikariPool - Start completed.
+2026-08-01 09:59:31.022 [File Watcher] INFO  o.s.b.d.a.LocalDevToolsAutoConfiguration$RestartingClassPathChangeChangedEventListener - [] - Restarting due to 2 class path changes (0 additions, 0 deletions, 2 modifications)
+2026-08-01 09:59:31.026 [Thread-1] INFO  o.s.boot.tomcat.GracefulShutdown - [] - Commencing graceful shutdown. Waiting for active requests to complete
+2026-08-01 09:59:31.027 [tomcat-shutdown] INFO  o.a.coyote.http11.Http11NioProtocol - [] - Pausing ProtocolHandler ["http-nio-8083"]
+2026-08-01 09:59:31.031 [tomcat-shutdown] INFO  o.s.boot.tomcat.GracefulShutdown - [] - Graceful shutdown complete
+2026-08-01 09:59:31.031 [Thread-1] INFO  o.a.coyote.http11.Http11NioProtocol - [] - Stopping ProtocolHandler ["http-nio-8083"]
+2026-08-01 09:59:31.036 [Thread-1] INFO  com.zaxxer.hikari.HikariDataSource - [] - NoticeHikariPool - Shutdown initiated...
+2026-08-01 09:59:31.081 [Thread-1] INFO  com.zaxxer.hikari.HikariDataSource - [] - NoticeHikariPool - Shutdown completed.
+2026-08-01 09:59:31.168 [restartedMain] INFO  com.kyi.bc.notice.Application - [] - Starting Application using Java 25.0.4 with PID 12580 (D:\bc-workspace\bcnotice\bc.notice\target\classes started by KYI.2310010 in D:\bc-workspace\bcnotice\bc.notice)
+2026-08-01 09:59:31.169 [restartedMain] INFO  com.kyi.bc.notice.Application - [] - The following 1 profile is active: "dev"
+2026-08-01 09:59:31.444 [restartedMain] INFO  o.s.boot.tomcat.TomcatWebServer - [] - Tomcat initialized with port 8083 (http)
+2026-08-01 09:59:31.445 [restartedMain] INFO  o.a.coyote.http11.Http11NioProtocol - [] - Initializing ProtocolHandler ["http-nio-8083"]
+2026-08-01 09:59:31.445 [restartedMain] INFO  o.a.catalina.core.StandardService - [] - Starting service [Tomcat]
+2026-08-01 09:59:31.445 [restartedMain] INFO  o.a.catalina.core.StandardEngine - [] - Starting Servlet engine: [Apache Tomcat/11.0.22]
+2026-08-01 09:59:31.460 [restartedMain] INFO  o.s.b.w.c.s.WebApplicationContextInitializer - [] - Root WebApplicationContext: initialization completed in 288 ms
+2026-08-01 09:59:31.668 [restartedMain] INFO  o.s.s.c.a.a.c.InitializeUserDetailsBeanManagerConfigurer$InitializeUserDetailsManagerConfigurer - [] - Global AuthenticationManager configured with UserDetailsService bean with name customUserDetailsService
+2026-08-01 09:59:31.839 [restartedMain] INFO  o.a.coyote.http11.Http11NioProtocol - [] - Starting ProtocolHandler ["http-nio-8083"]
+2026-08-01 09:59:31.842 [restartedMain] INFO  o.s.boot.tomcat.TomcatWebServer - [] - Tomcat started on port 8083 (http) with context path '/'
+2026-08-01 09:59:31.844 [restartedMain] INFO  com.kyi.bc.notice.Application - [] - Started Application in 0.7 seconds (process running for 79.066)
+2026-08-01 09:59:31.845 [restartedMain] INFO  o.s.b.d.a.ConditionEvaluationDeltaLoggingListener - [] - Condition evaluation unchanged
+2026-08-01 11:15:08.523 [SpringApplicationShutdownHook] INFO  o.s.boot.tomcat.GracefulShutdown - [] - Commencing graceful shutdown. Waiting for active requests to complete
+2026-08-01 11:15:08.527 [tomcat-shutdown] INFO  o.s.boot.tomcat.GracefulShutdown - [] - Graceful shutdown complete
+2026-08-01 11:15:28.227 [background-preinit] INFO  o.h.validator.internal.util.Version - [] - HV000001: Hibernate Validator 9.1.0.Final
+2026-08-01 11:15:28.254 [restartedMain] INFO  com.kyi.bc.notice.Application - [] - Starting Application using Java 25.0.4 with PID 9172 (D:\bc-workspace\bcnotice\bc.notice\target\classes started by KYI.2310010 in D:\bc-workspace\bcnotice\bc.notice)
+2026-08-01 11:15:28.254 [restartedMain] INFO  com.kyi.bc.notice.Application - [] - The following 1 profile is active: "dev"
+2026-08-01 11:15:28.293 [restartedMain] INFO  o.s.b.d.restart.ChangeableUrls - [] - The Class-Path manifest attribute in C:\Users\KYI.2310010\.m2\repository\com\oracle\database\jdbc\ojdbc11\23.26.2.0.0\ojdbc11-23.26.2.0.0.jar referenced one or more files that do not exist: file:/C:/Users/KYI.2310010/.m2/repository/com/oracle/database/jdbc/ojdbc11/23.26.2.0.0/oraclepki.jar
+2026-08-01 11:15:28.293 [restartedMain] INFO  o.s.b.d.restart.ChangeableUrls - [] - The Class-Path manifest attribute in C:\Users\KYI.2310010\.m2\repository\com\oracle\database\nls\orai18n\23.26.2.0.0\orai18n-23.26.2.0.0.jar referenced one or more files that do not exist: file:/C:/Users/KYI.2310010/.m2/repository/com/oracle/database/nls/orai18n/23.26.2.0.0/orai18n-mapping.jar,file:/C:/Users/KYI.2310010/.m2/repository/com/oracle/database/nls/orai18n/23.26.2.0.0/orai18n-utility.jar,file:/C:/Users/KYI.2310010/.m2/repository/com/oracle/database/nls/orai18n/23.26.2.0.0/orai18n-collation.jar,file:/C:/Users/KYI.2310010/.m2/repository/com/oracle/database/nls/orai18n/23.26.2.0.0/orai18n-translation.jar,file:/C:/Users/KYI.2310010/.m2/repository/com/oracle/database/nls/orai18n/23.26.2.0.0/orai18n-net.jar,file:/C:/Users/KYI.2310010/.m2/repository/com/oracle/database/nls/orai18n/23.26.2.0.0/orai18n-servlet.jar,file:/C:/Users/KYI.2310010/.m2/repository/com/oracle/database/nls/orai18n/23.26.2.0.0/orai18n-lcsd.jar,file:/C:/Users/KYI.2310010/.m2/repository/com/oracle/database/nls/orai18n/23.26.2.0.0/orai18n-tools.jar,file:/C:/Users/KYI.2310010/.m2/repository/com/oracle/database/nls/orai18n/23.26.2.0.0/gdk_custom.jar
+2026-08-01 11:15:28.293 [restartedMain] INFO  o.s.b.d.e.DevToolsPropertyDefaultsPostProcessor - [] - Devtools property defaults active! Set 'spring.devtools.add-properties' to 'false' to disable
+2026-08-01 11:15:28.293 [restartedMain] INFO  o.s.b.d.e.DevToolsPropertyDefaultsPostProcessor - [] - For additional web related logging consider setting the 'logging.level.web' property to 'DEBUG'
+2026-08-01 11:15:29.216 [restartedMain] INFO  o.s.boot.tomcat.TomcatWebServer - [] - Tomcat initialized with port 8083 (http)
+2026-08-01 11:15:29.224 [restartedMain] INFO  o.a.coyote.http11.Http11NioProtocol - [] - Initializing ProtocolHandler ["http-nio-8083"]
+2026-08-01 11:15:29.226 [restartedMain] INFO  o.a.catalina.core.StandardService - [] - Starting service [Tomcat]
+2026-08-01 11:15:29.226 [restartedMain] INFO  o.a.catalina.core.StandardEngine - [] - Starting Servlet engine: [Apache Tomcat/11.0.22]
+2026-08-01 11:15:29.255 [restartedMain] INFO  o.s.b.w.c.s.WebApplicationContextInitializer - [] - Root WebApplicationContext: initialization completed in 960 ms
+2026-08-01 11:15:29.836 [restartedMain] INFO  o.s.s.c.a.a.c.InitializeUserDetailsBeanManagerConfigurer$InitializeUserDetailsManagerConfigurer - [] - Global AuthenticationManager configured with UserDetailsService bean with name customUserDetailsService
+2026-08-01 11:15:30.154 [restartedMain] INFO  o.a.coyote.http11.Http11NioProtocol - [] - Starting ProtocolHandler ["http-nio-8083"]
+2026-08-01 11:15:30.199 [restartedMain] INFO  o.s.boot.tomcat.TomcatWebServer - [] - Tomcat started on port 8083 (http) with context path '/'
+2026-08-01 11:15:30.203 [restartedMain] INFO  com.kyi.bc.notice.Application - [] - Started Application in 2.29 seconds (process running for 2.638)
+2026-08-01 11:15:41.599 [http-nio-8083-exec-1] INFO  o.a.c.c.C.[Tomcat].[localhost].[/] - [] - Initializing Spring DispatcherServlet 'dispatcherServlet'
+2026-08-01 11:15:41.601 [http-nio-8083-exec-1] INFO  o.s.web.servlet.DispatcherServlet - [] - Initializing Servlet 'dispatcherServlet'
+2026-08-01 11:15:41.601 [http-nio-8083-exec-1] INFO  o.s.web.servlet.DispatcherServlet - [] - Completed initialization in 0 ms
+2026-08-01 11:15:41.677 [http-nio-8083-exec-1] INFO  com.zaxxer.hikari.HikariDataSource - [] - NoticeHikariPool - Starting...
+2026-08-01 11:15:41.913 [http-nio-8083-exec-1] INFO  com.zaxxer.hikari.pool.HikariPool - [] - NoticeHikariPool - Added connection oracle.jdbc.driver.T4CConnection@36106d02
+2026-08-01 11:15:41.913 [http-nio-8083-exec-1] INFO  com.zaxxer.hikari.HikariDataSource - [] - NoticeHikariPool - Start completed.
+2026-08-01 11:19:02.825 [SpringApplicationShutdownHook] INFO  o.s.boot.tomcat.GracefulShutdown - [] - Commencing graceful shutdown. Waiting for active requests to complete
+2026-08-01 11:19:02.831 [tomcat-shutdown] INFO  o.s.boot.tomcat.GracefulShutdown - [] - Graceful shutdown complete
+2026-08-01 11:19:02.833 [SpringApplicationShutdownHook] INFO  com.zaxxer.hikari.HikariDataSource - [] - NoticeHikariPool - Shutdown initiated...
+2026-08-01 11:19:02.927 [SpringApplicationShutdownHook] INFO  com.zaxxer.hikari.HikariDataSource - [] - NoticeHikariPool - Shutdown completed.
+2026-08-01 11:20:24.945 [background-preinit] INFO  o.h.validator.internal.util.Version - [] - HV000001: Hibernate Validator 9.1.0.Final
+2026-08-01 11:20:24.974 [restartedMain] INFO  com.kyi.bc.notice.Application - [] - Starting Application using Java 25.0.4 with PID 5156 (D:\bc-workspace\bcnotice\bc.notice\target\classes started by KYI.2310010 in D:\bc-workspace\bcnotice\bc.notice)
+2026-08-01 11:20:24.975 [restartedMain] INFO  com.kyi.bc.notice.Application - [] - The following 1 profile is active: "dev"
+2026-08-01 11:20:25.014 [restartedMain] INFO  o.s.b.d.restart.ChangeableUrls - [] - The Class-Path manifest attribute in C:\Users\KYI.2310010\.m2\repository\com\oracle\database\jdbc\ojdbc11\23.26.2.0.0\ojdbc11-23.26.2.0.0.jar referenced one or more files that do not exist: file:/C:/Users/KYI.2310010/.m2/repository/com/oracle/database/jdbc/ojdbc11/23.26.2.0.0/oraclepki.jar
+2026-08-01 11:20:25.014 [restartedMain] INFO  o.s.b.d.restart.ChangeableUrls - [] - The Class-Path manifest attribute in C:\Users\KYI.2310010\.m2\repository\com\oracle\database\nls\orai18n\23.26.2.0.0\orai18n-23.26.2.0.0.jar referenced one or more files that do not exist: file:/C:/Users/KYI.2310010/.m2/repository/com/oracle/database/nls/orai18n/23.26.2.0.0/orai18n-mapping.jar,file:/C:/Users/KYI.2310010/.m2/repository/com/oracle/database/nls/orai18n/23.26.2.0.0/orai18n-utility.jar,file:/C:/Users/KYI.2310010/.m2/repository/com/oracle/database/nls/orai18n/23.26.2.0.0/orai18n-collation.jar,file:/C:/Users/KYI.2310010/.m2/repository/com/oracle/database/nls/orai18n/23.26.2.0.0/orai18n-translation.jar,file:/C:/Users/KYI.2310010/.m2/repository/com/oracle/database/nls/orai18n/23.26.2.0.0/orai18n-net.jar,file:/C:/Users/KYI.2310010/.m2/repository/com/oracle/database/nls/orai18n/23.26.2.0.0/orai18n-servlet.jar,file:/C:/Users/KYI.2310010/.m2/repository/com/oracle/database/nls/orai18n/23.26.2.0.0/orai18n-lcsd.jar,file:/C:/Users/KYI.2310010/.m2/repository/com/oracle/database/nls/orai18n/23.26.2.0.0/orai18n-tools.jar,file:/C:/Users/KYI.2310010/.m2/repository/com/oracle/database/nls/orai18n/23.26.2.0.0/gdk_custom.jar
+2026-08-01 11:20:25.014 [restartedMain] INFO  o.s.b.d.e.DevToolsPropertyDefaultsPostProcessor - [] - Devtools property defaults active! Set 'spring.devtools.add-properties' to 'false' to disable
+2026-08-01 11:20:25.014 [restartedMain] INFO  o.s.b.d.e.DevToolsPropertyDefaultsPostProcessor - [] - For additional web related logging consider setting the 'logging.level.web' property to 'DEBUG'
+2026-08-01 11:20:26.039 [restartedMain] INFO  o.s.boot.tomcat.TomcatWebServer - [] - Tomcat initialized with port 8083 (http)
+2026-08-01 11:20:26.047 [restartedMain] INFO  o.a.coyote.http11.Http11NioProtocol - [] - Initializing ProtocolHandler ["http-nio-8083"]
+2026-08-01 11:20:26.048 [restartedMain] INFO  o.a.catalina.core.StandardService - [] - Starting service [Tomcat]
+2026-08-01 11:20:26.049 [restartedMain] INFO  o.a.catalina.core.StandardEngine - [] - Starting Servlet engine: [Apache Tomcat/11.0.22]
+2026-08-01 11:20:26.078 [restartedMain] INFO  o.s.b.w.c.s.WebApplicationContextInitializer - [] - Root WebApplicationContext: initialization completed in 1063 ms
+2026-08-01 11:20:26.718 [restartedMain] INFO  o.s.s.c.a.a.c.InitializeUserDetailsBeanManagerConfigurer$InitializeUserDetailsManagerConfigurer - [] - Global AuthenticationManager configured with UserDetailsService bean with name customUserDetailsService
+2026-08-01 11:20:27.028 [restartedMain] INFO  o.a.coyote.http11.Http11NioProtocol - [] - Starting ProtocolHandler ["http-nio-8083"]
+2026-08-01 11:20:27.045 [restartedMain] INFO  o.s.boot.tomcat.TomcatWebServer - [] - Tomcat started on port 8083 (http) with context path '/'
+2026-08-01 11:20:27.050 [restartedMain] INFO  com.kyi.bc.notice.Application - [] - Started Application in 2.42 seconds (process running for 2.731)
+2026-08-01 11:20:42.169 [http-nio-8083-exec-2] INFO  o.a.c.c.C.[Tomcat].[localhost].[/] - [] - Initializing Spring DispatcherServlet 'dispatcherServlet'
+2026-08-01 11:20:42.170 [http-nio-8083-exec-2] INFO  o.s.web.servlet.DispatcherServlet - [] - Initializing Servlet 'dispatcherServlet'
+2026-08-01 11:20:42.171 [http-nio-8083-exec-2] INFO  o.s.web.servlet.DispatcherServlet - [] - Completed initialization in 1 ms
+2026-08-01 11:20:42.332 [http-nio-8083-exec-2] INFO  com.zaxxer.hikari.HikariDataSource - [] - NoticeHikariPool - Starting...
+2026-08-01 11:20:42.585 [http-nio-8083-exec-2] INFO  com.zaxxer.hikari.pool.HikariPool - [] - NoticeHikariPool - Added connection oracle.jdbc.driver.T4CConnection@759acebf
+2026-08-01 11:20:42.586 [http-nio-8083-exec-2] INFO  com.zaxxer.hikari.HikariDataSource - [] - NoticeHikariPool - Start completed.
+2026-08-01 11:32:26.958 [SpringApplicationShutdownHook] INFO  o.s.boot.tomcat.GracefulShutdown - [] - Commencing graceful shutdown. Waiting for active requests to complete
+2026-08-01 11:32:26.967 [tomcat-shutdown] INFO  o.s.boot.tomcat.GracefulShutdown - [] - Graceful shutdown complete
+2026-08-01 11:32:26.975 [SpringApplicationShutdownHook] INFO  com.zaxxer.hikari.HikariDataSource - [] - NoticeHikariPool - Shutdown initiated...
+2026-08-01 11:32:27.055 [SpringApplicationShutdownHook] INFO  com.zaxxer.hikari.HikariDataSource - [] - NoticeHikariPool - Shutdown completed.
